@@ -1,0 +1,33 @@
+[
+    {
+        "id": 1,
+        "nombre": "Pink Oversized XL T-Shirt",
+        "precio": 99.99,
+        "imagen": "../img/Cupid South Mockup.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Red South Oversized XL T-Shirt",
+        "precio": 99.99,
+        "imagen": "../img/Artboard 3 Mockup.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Blue Blessed XL T-Shirt",
+        "precio": 99.99,
+        "imagen": "../img/Cupid Blessed Mockup (3).jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Faith & Glory XL T-Shirt",
+        "precio": 99.99,
+        "imagen": "../img/Angel Mockup.jpg"
+    }
+,
+    {
+        "id": 5,
+        "nombre": "Mosair - XL T-Shirt",
+        "precio": 99.99,
+        "imagen": "../img/Artboard 2 Mockup.jpg"
+    }
+]

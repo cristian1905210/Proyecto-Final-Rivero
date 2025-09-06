@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>South</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=New+Rocker&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/css.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+
+    <div class="nav">
+        <h1 class="new-rocker-regular South">South</h1>
+    </div>
+
+    <div class="container">
+        <div class="content">
+            <h1 class="new-rocker-regular">Welcome to South</h1>
+        </div>
+
+        <div class="content2">
+            <h1 class="new-rocker-regular">Welcome to South</h1>
+            <div class="contacto">
+                <a class="contact__whatsapp" href="https://wa.me/3541232576"><img src="../img/whatsapp.png" alt="WhatsApp"></a>
+                <a class="contact__instagram" href="https://www.instagram.com/emaaarivero/#"><img src="../img/instagram.png" alt="Instagram"></a>
+                <a class="contact__facebook" href="#"><img src="../img/facebook.png" alt="Facebook"></a>
+            </div>
+        </div>
+
+        <div class="content">
+            <h1 class="new-rocker-regular">Welcome to South</h1>
+        </div>
+    </div>
+
+    <div class="main">
+        <h1 class="new-rocker-regular ourProducts">Our Products</h1>
+        <div class="grid"></div>
+    </div>
+
+    <div id="modalCarrito" class="modal">
+        <div class="modal-content">
+            <span class="cerrar">&times;</span>
+            <h2>Carrito de Compras</h2>
+            <ul class="carrito-lista-modal"></ul>
+            <p class="total-modal"></p>
+            <button id="vaciarCarrito">Vaciar Carrito</button>
+        </div>
+    </div>
+
+    <div id="modalPago" class="modal">
+    <div class="modal-content">
+        <span class="cerrar" id="cerrarPago">&times;</span>
+        <h2>Formulario de Pago</h2>
+        <form id="formPago">
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" required>
+
+            <label for="tarjeta">Número de tarjeta:</label>
+            <input type="text" id="tarjeta" maxlength="16" required>
+
+            <label for="fecha">Fecha de vencimiento (MM/AA):</label>
+            <input type="text" id="fecha" maxlength="5" placeholder="MM/AA" required>
+
+            <label for="cvv">CVV:</label>
+            <input type="text" id="cvv" maxlength="3" required>
+
+            <button type="submit" class="checkout">Pagar</button>
+        </form>
+    </div>
+</div>
+
+    <button id="abrirCarrito">Ver Carrito 🛒</button>
+
+    <footer> 
+        <p class="footer-text">© 2025 South. All rights reserved.</p>
+    </footer>
+
+    <script src="../javascript/js.js"></script>
+</body>
+</html>
